@@ -1,0 +1,282 @@
+[
+  {
+    "question_id": "6f9b354f",
+    "question_type": "single-session-user",
+    "question": "What color did I repaint my bedroom walls?",
+    "answer": "a lighter shade of gray",
+    "question_date": "2023/05/30 (Tue) 22:42"
+  },
+  {
+    "question_id": "ad7109d1",
+    "question_type": "single-session-user",
+    "question": "What speed is my new internet plan?",
+    "answer": "500 Mbps",
+    "question_date": "2023/05/30 (Tue) 21:56"
+  },
+  {
+    "question_id": "6b168ec8",
+    "question_type": "single-session-user",
+    "question": "How many bikes do I own?",
+    "answer": "three",
+    "question_date": "2023/05/30 (Tue) 20:24"
+  },
+  {
+    "question_id": "8a137a7f",
+    "question_type": "single-session-user",
+    "question": "What type of bulb did I replace in my bedside lamp?",
+    "answer": "Philips LED bulb",
+    "question_date": "2023/05/30 (Tue) 14:18"
+  },
+  {
+    "question_id": "1faac195",
+    "question_type": "single-session-user",
+    "question": "Where does my sister Emily live?",
+    "answer": "Denver",
+    "question_date": "2023/05/30 (Tue) 19:50"
+  },
+  {
+    "question_id": "d23cf73b",
+    "question_type": "multi-session",
+    "question": "How many different cuisines have I learned to cook or tried out in the past few months?",
+    "answer": 4,
+    "question_date": "2023/05/30 (Tue) 16:04"
+  },
+  {
+    "question_id": "eeda8a6d_abs",
+    "question_type": "multi-session",
+    "question": "How many fish are there in my 30-gallon tank?",
+    "answer": "The information provided is not enough. You did not mention that you have a 30-gallon tank.",
+    "question_date": "2023/05/30 (Tue) 19:56"
+  },
+  {
+    "question_id": "06f04340",
+    "question_type": "single-session-preference",
+    "question": "What should I serve for dinner this weekend with my homegrown ingredients?",
+    "answer": "The user would prefer dinner suggestions that incorporate their homegrown cherry tomatoes and herbs like basil and mint, highlighting recipes that showcase their garden produce. They might not prefer suggestions that do not utilize these specific ingredients or do not emphasize the use of homegrown elements.",
+    "question_date": "2023/05/30 (Tue) 21:35"
+  },
+  {
+    "question_id": "b0479f84",
+    "question_type": "single-session-preference",
+    "question": "I've got some free time tonight, any documentary recommendations?",
+    "answer": "The user would prefer documentary recommendations that are similar in style and theme to 'Our Planet', 'Free Solo', and 'Tiger King', which they have previously enjoyed. They might not prefer recommendations of documentaries that are vastly different in tone or subject matter from these titles. The preferred response utilizes the user's previously mentioned viewing history to suggest documentaries that cater to their tastes.",
+    "question_date": "2023/05/30 (Tue) 22:56"
+  },
+  {
+    "question_id": "1d4e3b97",
+    "question_type": "single-session-preference",
+    "question": "I noticed my bike seems to be performing even better during my Sunday group rides. Could there be a reason for this?",
+    "answer": "The user would prefer responses that reference specific details from their previous interactions, such as the replacement of the bike's chain and cassette, and the use of a new Garmin bike computer. They might prefer explanations that connect these details to the observed improvement in bike performance. The user may not prefer responses that fail to acknowledge these specific details or provide vague, general explanations for the improvement.",
+    "question_date": "2024/02/20 (Tue) 23:40"
+  },
+  {
+    "question_id": "a4996e51",
+    "question_type": "multi-session",
+    "question": "How many hours do I work in a typical week during peak campaign seasons?",
+    "answer": "50",
+    "question_date": "2023/05/30 (Tue) 15:17"
+  },
+  {
+    "question_id": "a1cc6108",
+    "question_type": "multi-session",
+    "question": "How old was I when Alex was born?",
+    "answer": "11",
+    "question_date": "2023/05/30 (Tue) 20:23"
+  },
+  {
+    "question_id": "a96c20ee",
+    "question_type": "multi-session",
+    "question": "At which university did I present a poster on my thesis research?",
+    "answer": "Harvard University",
+    "question_date": "2023/05/30 (Tue) 21:47"
+  },
+  {
+    "question_id": "c18a7dc8",
+    "question_type": "multi-session",
+    "question": "How many years older am I than when I graduated from college?",
+    "answer": "7",
+    "question_date": "2023/05/30 (Tue) 23:37"
+  },
+  {
+    "question_id": "efc3f7c2",
+    "question_type": "multi-session",
+    "question": "How much earlier do I wake up on Fridays compared to other weekdays?",
+    "answer": "30 minutes",
+    "question_date": "2023/05/30 (Tue) 16:24"
+  },
+  {
+    "question_id": "a96c20ee_abs",
+    "question_type": "multi-session",
+    "question": "At which university did I present a poster for my undergrad course research project?",
+    "answer": "The information provided is not enough. You did not mention presenting a poster for your undergrad course research project.",
+    "question_date": "2023/05/30 (Tue) 12:03"
+  },
+  {
+    "question_id": "gpt4_1e4a8aeb",
+    "question_type": "temporal-reasoning",
+    "question": "How many days passed between the day I attended the gardening workshop and the day I planted the tomato saplings?",
+    "answer": "6 days. 7 days (including the last day) is also acceptable.",
+    "question_date": "2023/05/08 (Mon) 06:05"
+  },
+  {
+    "question_id": "gpt4_74aed68e",
+    "question_type": "temporal-reasoning",
+    "question": "How many days passed between the day I replaced my spark plugs and the day I participated in the Turbocharged Tuesdays auto racking event?",
+    "answer": "29 days. 30 days (including the last day) is also acceptable.",
+    "question_date": "2023/04/01 (Sat) 21:42"
+  },
+  {
+    "question_id": "bcbe585f",
+    "question_type": "temporal-reasoning",
+    "question": "How many weeks ago did I attend a bird watching workshop at the local Audubon society?",
+    "answer": 4,
+    "question_date": "2023/05/01 (Mon) 23:16"
+  },
+  {
+    "question_id": "gpt4_7ca326fa",
+    "question_type": "temporal-reasoning",
+    "question": "Who graduated first, second and third among Emma, Rachel and Alex?",
+    "answer": "Emma graduated first, followed by Rachel and then Alex.",
+    "question_date": "2022/08/20 (Sat) 21:47"
+  },
+  {
+    "question_id": "gpt4_d6585ce9",
+    "question_type": "temporal-reasoning",
+    "question": "Who did I go with to the music event last Saturday?",
+    "answer": "my parents",
+    "question_date": "2023/04/22 (Sat) 08:01"
+  },
+  {
+    "question_id": "gpt4_59149c78",
+    "question_type": "temporal-reasoning",
+    "question": "I mentioned that I participated in an art-related event two weeks ago. Where was that event held at?",
+    "answer": "The Metropolitan Museum of Art.",
+    "question_date": "2023/02/01 (Wed) 08:41"
+  },
+  {
+    "question_id": "gpt4_4929293b",
+    "question_type": "temporal-reasoning",
+    "question": "What was the the life event of one of my relatives that I participated in a week ago?",
+    "answer": "my cousin's wedding",
+    "question_date": "2023/06/22 (Thu) 18:33"
+  },
+  {
+    "question_id": "4dfccbf8",
+    "question_type": "temporal-reasoning",
+    "question": "What did I do with Rachel on the Wednesday two months ago?",
+    "answer": "I started taking ukulele lessons with Rachel.",
+    "question_date": "2023/04/01 (Sat) 16:08"
+  },
+  {
+    "question_id": "6e984302",
+    "question_type": "temporal-reasoning",
+    "question": "I mentioned an investment for a competition four weeks ago? What did I buy?",
+    "answer": "I got my own set of sculpting tools.",
+    "question_date": "2023/04/01 (Sat) 08:30"
+  },
+  {
+    "question_id": "gpt4_6ed717ea",
+    "question_type": "temporal-reasoning",
+    "question": "Which item did I purchase first, the dog bed for Max or the training pads for Luna?",
+    "answer": "Training pads for Luna",
+    "question_date": "2023/05/29 (Mon) 08:51"
+  },
+  {
+    "question_id": "a3838d2b",
+    "question_type": "temporal-reasoning",
+    "question": "How many charity events did I participate in before the 'Run for the Cure' event?",
+    "answer": "4",
+    "question_date": "2023/11/29 (Wed) 03:31"
+  },
+  {
+    "question_id": "gpt4_65aabe59",
+    "question_type": "temporal-reasoning",
+    "question": "Which device did I set up first, the smart thermostat or the mesh network system?",
+    "answer": "Smart thermostat",
+    "question_date": "2023/05/25 (Thu) 11:29"
+  },
+  {
+    "question_id": "gpt4_c27434e8",
+    "question_type": "temporal-reasoning",
+    "question": "Which project did I start first, the Ferrari model or the Japanese Zero fighter plane model?",
+    "answer": "Japanese Zero fighter plane model",
+    "question_date": "2023/05/29 (Mon) 21:05"
+  },
+  {
+    "question_id": "18bc8abd",
+    "question_type": "knowledge-update",
+    "question": "What brand of BBQ sauce am I currently obsessed with?",
+    "answer": "Kansas City Masterpiece",
+    "question_date": "2023/07/15 (Sat) 07:37"
+  },
+  {
+    "question_id": "9bbe84a2",
+    "question_type": "knowledge-update",
+    "question": "What was my previous goal for my Apex Legends level before I updated my goal?",
+    "answer": "level 100",
+    "question_date": "2023/10/08 (Sun) 15:29"
+  },
+  {
+    "question_id": "dad224aa",
+    "question_type": "knowledge-update",
+    "question": "What time do I wake up on Saturday mornings?",
+    "answer": "7:30 am",
+    "question_date": "2023/06/24 (Sat) 03:58"
+  },
+  {
+    "question_id": "07741c45",
+    "question_type": "knowledge-update",
+    "question": "Where do I currently keep my old sneakers?",
+    "answer": "in a shoe rack in my closet",
+    "question_date": "2023/06/23 (Fri) 07:31"
+  },
+  {
+    "question_id": "58470ed2",
+    "question_type": "single-session-assistant",
+    "question": "I was going through our previous conversation about The Library of Babel, and I wanted to confirm - what did Borges say about the center and circumference of the Library?",
+    "answer": "According to Borges, 'The Library is a sphere whose exact center is any one of its hexagons and whose circumference is inaccessible.'",
+    "question_date": "2023/05/30 (Tue) 23:56"
+  },
+  {
+    "question_id": "71a3fd6b",
+    "question_type": "single-session-assistant",
+    "question": "I'm planning my trip to Speyer again and I wanted to confirm, what's the phone number of the Speyer tourism board that you provided me earlier?",
+    "answer": "+49 (0) 62 32 / 14 23 - 0",
+    "question_date": "2023/05/30 (Tue) 21:38"
+  },
+  {
+    "question_id": "e8a79c70",
+    "question_type": "single-session-assistant",
+    "question": "I was going through our previous conversation about making a classic French omelette, and I wanted to confirm - how many eggs did you say we need for the recipe?",
+    "answer": "2-3 eggs",
+    "question_date": "2023/05/30 (Tue) 08:29"
+  },
+  {
+    "question_id": "e3fc4d6e",
+    "question_type": "single-session-assistant",
+    "question": "I wanted to follow up on our previous conversation about the fusion breakthrough at Lawrence Livermore National Laboratory. Can you remind me who is the President's Chief Advisor for Science and Technology mentioned in the article?",
+    "answer": "Dr. Arati Prabhakar",
+    "question_date": "2023/05/30 (Tue) 22:22"
+  },
+  {
+    "question_id": "4baee567",
+    "question_type": "single-session-assistant",
+    "question": "I was looking back at our previous chat and I wanted to confirm, how many times did the Chiefs play the Jaguars at Arrowhead Stadium?",
+    "answer": "The Chiefs played the Jaguars 12 times at Arrowhead Stadium.",
+    "question_date": "2023/05/30 (Tue) 23:21"
+  },
+  {
+    "question_id": "561fabcd",
+    "question_type": "single-session-assistant",
+    "question": "I was thinking back to our previous conversation about the Radiation Amplified zombie, and I was wondering if you remembered what we finally decided to name it?",
+    "answer": "Fissionator.",
+    "question_date": "2023/05/30 (Tue) 20:36"
+  },
+  {
+    "question_id": "ac031881",
+    "question_type": "single-session-assistant",
+    "question": "I'm trying to recall what the designation on my jumpsuit was that helped me find the file number in the records room?",
+    "answer": "The designation on your jumpsuit was 'LIV'.",
+    "question_date": "2023/05/30 (Tue) 22:54"
+  }
+]

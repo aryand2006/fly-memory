@@ -91,3 +91,13 @@ benchmarked flywire, flyhash, distributed synaptic memory, and conventional retr
 **result:** dense int8 achieved 78.9% semantic recall, pca64 achieved 75.3%, flyhash achieved 51.0%, and real flywire achieved 32.8%. distributed synaptic memory suffered severe interference and nearly zero semantic recall.
 
 **takeaway:** biological connectivity alone doesn't produce an efficient memory system. conventional compressed retrieval is remarkably strong. shifting toward biologically inspired memory management rather than replacing conventional storage.
+
+### 11. can ai learn what to remember?
+
+built an adaptive memory controller and evaluated it on longmemeval, using 101 development and 399 held-out questions.
+
+**result:** adaptive memory retrieved all evidence sessions for 93.9% of answerable questions using 256 chunks, compared to 82.1% for full-history hybrid retrieval. at 128 chunks, adaptive dense achieved 84.5%. real and rewired flywire performed identically on the primary metric.
+
+**end-to-end evaluation:** tested five memory systems with qwen2.5-3b on 40 questions. full-history hybrid retrieval achieved 45% answer accuracy, adaptive dense achieved 40% while retaining 26% of the original chunks, and both real and rewired flywire achieved 30%.
+
+**takeaway:** adaptive memory is promising for compression and knowledge updates but struggles with precise historical details. retrieval accuracy alone is insufficient. moving toward specialized memory compartments, semantic consolidation, temporal reasoning, and tool-assisted intelligence.
