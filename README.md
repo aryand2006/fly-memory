@@ -120,4 +120,9 @@ built a hierarchical procedural memory with learned skill routing and closed-loo
 
 using previously acquired skills increased difficult training-task acquisition from 79.2% to 93.8%.
 
-**takeaway:** acquired capabilities can facilitate further learning, while selective skill activation reduces search interference. moving toward parameterized abstractions, external programming benchmarks, and llm integration.
+**independent validation:** tested 12 new worlds at half the evaluation search budget. routed hierarchical memory
+achieved 79.7% overall accuracy compared to 62.8% for cold search, using 25.3% less search computation.
+
+unrestricted hierarchical memory achieved 99.0% deep compositional accuracy. closed-loop acquisition improved difficult training-task success from 69.3% to 85.4%.
+
+**takeaway:** procedural learning and cumulative acquisition benefits replicated, but skill selection remains a bottleneck. moving beyond synthetic environments to real programming tasks and executable skill formation with language models.
