@@ -111,3 +111,13 @@ learned reusable executable skills from previously solved problems and tested th
 however, retention of earlier problem-solving abilities fell from 100% to 34.4% as the skill library grew.
 
 **takeaway:** experience can improve computational capability through abstraction, but accumulating skills introduces search interference. exploring hierarchical abstraction, context-aware skill selection, and cumulative learning.
+
+### 13. can intelligence accelerate its own acquisition?
+
+built a hierarchical procedural memory with learned skill routing and closed-loop acquisition, using bidirectional search as a stronger conventional baseline.
+
+**result:** routed hierarchical memory achieved 93.8% overall accuracy and 95.8% deep compositional accuracy, using 36.8% less search computation than cold search. earlier task accuracy remained at 100%.
+
+using previously acquired skills increased difficult training-task acquisition from 79.2% to 93.8%.
+
+**takeaway:** acquired capabilities can facilitate further learning, while selective skill activation reduces search interference. moving toward parameterized abstractions, external programming benchmarks, and llm integration.
