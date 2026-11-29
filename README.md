@@ -101,3 +101,13 @@ built an adaptive memory controller and evaluated it on longmemeval, using 101 d
 **end-to-end evaluation:** tested five memory systems with qwen2.5-3b on 40 questions. full-history hybrid retrieval achieved 45% answer accuracy, adaptive dense achieved 40% while retaining 26% of the original chunks, and both real and rewired flywire achieved 30%.
 
 **takeaway:** adaptive memory is promising for compression and knowledge updates but struggles with precise historical details. retrieval accuracy alone is insufficient. moving toward specialized memory compartments, semantic consolidation, temporal reasoning, and tool-assisted intelligence.
+
+### 12. can experience become intelligence?
+
+learned reusable executable skills from previously solved problems and tested their ability to compose on unseen tasks.
+
+**result:** at a fixed computational budget, learned skills solved 95.8% of compositional problems compared to 9.4% for both flat search and learned operation priors.
+
+however, retention of earlier problem-solving abilities fell from 100% to 34.4% as the skill library grew.
+
+**takeaway:** experience can improve computational capability through abstraction, but accumulating skills introduces search interference. exploring hierarchical abstraction, context-aware skill selection, and cumulative learning.
