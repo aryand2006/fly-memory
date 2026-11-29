@@ -83,3 +83,11 @@ used evolutionary search to optimize plasticity, recurrent dynamics, and memory 
 **result:** the larger search improved online learning from 56.8% to 84.3%, but retention fell to 26.1%. matched random wiring performed similarly, while conventional associative memory retained 99.5%.
 
 **takeaway:** the optimizer discovered rapid adaptation rather than durable memory. biological wiring and recurrent dynamics weren't enough to overcome the architecture's limitations. shifting toward distributed associative memory, sparse representations, and direct applications to ai.
+
+### 10. can biological memory scale to real information?
+
+benchmarked flywire, flyhash, distributed synaptic memory, and conventional retrieval on real natural-language embeddings at up to 10,000 memories.
+
+**result:** dense int8 achieved 78.9% semantic recall, pca64 achieved 75.3%, flyhash achieved 51.0%, and real flywire achieved 32.8%. distributed synaptic memory suffered severe interference and nearly zero semantic recall.
+
+**takeaway:** biological connectivity alone doesn't produce an efficient memory system. conventional compressed retrieval is remarkably strong. shifting toward biologically inspired memory management rather than replacing conventional storage.
